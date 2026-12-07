@@ -6,7 +6,7 @@ Public index last checked: **2026-10-18**
 
 ## Public Repository Directory
 
-This directory mirrors the 8 public repositories currently visible in the research-line organization on GitHub. Private or internal draft repositories are intentionally excluded from the public index.
+This directory mirrors the 8 core public repositories in the `research-line` organization (verified **2026-10-18**) plus the 2 bioinformatics research tools (`genotype-to-vcf`, `VFDistiller`) transferred from [`biotec-line`](https://github.com/biotec-line) on **2026-12-07** (Research Use Only — not medical devices or clinical diagnostics). Private or internal draft repositories are intentionally excluded from the public index.
 
 | Repository | Status | Domain | Public Role & Description |
 |---|---|---|---|
@@ -16,8 +16,10 @@ This directory mirrors the 8 public repositories currently visible in the resear
 | **[crm-cosmology](https://github.com/research-line/crm-cosmology)** | Active | Cosmology | Curvature Relaxation Model papers and code for modified-gravity checks across CMB, Pantheon+, MOND, and SPARC |
 | **[fst-nash](https://github.com/research-line/fst-nash)** | Active | Computational Biology | Potential-game diagnostics for chaperone systems and protein-folding regimes |
 | **[functional-stability-theory](https://github.com/research-line/functional-stability-theory)** | Active | Mathematical Physics | Functional Stability Theory material for domain proofs, applications, and reproducibility surfaces |
+| **[genotype-to-vcf](https://github.com/research-line/genotype-to-vcf)** | Active | Bioinformatics *(Research Use Only)* | Local-first DTC DNA raw-data to VCF 4.2 converter (GRCh37/GRCh38, dbSNP/FASTA, PySide6 GUI & CLI; transferred from `biotec-line`) |
 | **[rfep-framework](https://github.com/research-line/rfep-framework)** | Archived | Mathematical Physics | Earlier RFEP bridge material retained for citation, baseline comparison, and historical context |
 | **[rh-even-dominance](https://github.com/research-line/rh-even-dominance)** | Active | Number Theory | Conditional Riemann Hypothesis research atlas with scripts, certificates, Zenodo records, and proof-audit status boundaries |
+| **[VFDistiller](https://github.com/research-line/VFDistiller)** | Active | Bioinformatics *(Research Use Only)* | Local-first VCF/gVCF variant annotation & filtering desktop app (gnomAD, ClinVar-oriented fields, FASTA validation; transferred from `biotec-line`) |
 
 ## Profile Files
 
@@ -34,6 +36,8 @@ UTC day of the API's `pushed_at` field, not a local-time conversion:
 
 | Repository | Last Public Push | Why It Matters for Navigation |
 |---|---:|---|
+| **[genotype-to-vcf](https://github.com/research-line/genotype-to-vcf)** | **2026-11-23** | Local-first DTC DNA raw-data to VCF 4.2 converter *(transferred from `biotec-line`; Research Use Only)* |
+| **[VFDistiller](https://github.com/research-line/VFDistiller)** | **2026-11-22** | Local-first VCF/gVCF variant annotation desktop app *(transferred from `biotec-line`; Research Use Only)* |
 | **[.github](https://github.com/research-line/.github)** | **2026-10-18** | Organization profile, community health files, and machine-readable `llms.txt` |
 | **[fst-nash](https://github.com/research-line/fst-nash)** | **2026-10-15** | Computational-biology theory surface for potential-game protein-folding diagnostics |
 | **[functional-stability-theory](https://github.com/research-line/functional-stability-theory)** | **2026-10-08** | Main FST hub; route broad mathematical-physics, domain-proof, and application searches here first |

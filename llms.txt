@@ -8,28 +8,32 @@ Primary profile README (EN): https://github.com/research-line/.github/blob/main/
 Primary profile README (DE): https://github.com/research-line/.github/blob/main/profile/README_de.md
 
 research-line hosts public open-research repositories with papers, scripts, proof notes, reproducibility material, and project documentation.
-The work spans mathematical physics, cosmology, Riemann Hypothesis route analysis, number theory & Hecke quotient verification (HCT/abc conjecture), AI-society studies, computational biology theory, and related research software.
+The work spans mathematical physics, cosmology, Riemann Hypothesis route analysis, number theory & Hecke quotient verification (HCT/abc conjecture), AI-society studies, computational biology theory, and local-first bioinformatics research tools (genotype-to-vcf, VFDistiller — transferred from biotec-line on 2026-12-07, strictly Research Use Only, not medical devices or clinical diagnostics).
 All major repositories are Zenodo-linked with persistent DOIs for archival citation.
 
 ## Audience
 
 Researchers, mathematicians, computational scientists, and developers looking for open-access reproducibility material in mathematical physics, cosmology, number theory, AI-society studies, and computational biology theory.
 
-Public research-line repositories:
-- Public repository count: 8
+Public research-line repositories (indexed: 10 — 8 core verified 2026-10-18 + 2 bioinformatics research tools transferred from biotec-line on 2026-12-07):
+- Indexed repository count: 10
 - https://github.com/research-line/.github - Organization profile, default community-health files, and machine-readable ecosystem context.
 - https://github.com/research-line/abc-hct - High-Characteristic-Torsion abc research papers, proof notes, Manin symbol pairings over Hecke algebras, and reproducible no-Magma Hecke quotient rank certificates.
 - https://github.com/research-line/ai-elite-swr - LLM-assisted worldview reconstruction with papers, prompts, validation outputs, figures, and reproducible research data.
 - https://github.com/research-line/crm-cosmology - Curvature Relaxation Model papers and code for CMB, Pantheon+, MOND, and SPARC-oriented checks.
 - https://github.com/research-line/fst-nash - Potential-game diagnostics for chaperone systems and protein-folding regimes.
 - https://github.com/research-line/functional-stability-theory - Functional Stability Theory programme material, domain proofs, applications, and reproducibility surfaces.
+- https://github.com/research-line/genotype-to-vcf - Local-first DTC DNA raw-data to VCF 4.2 converter (GRCh37/GRCh38, dbSNP/FASTA, PySide6 GUI & headless CLI; Research Use Only, not a medical device; transferred from biotec-line).
 - https://github.com/research-line/rfep-framework - Archived Renormalized Free-Energy Principle bridge material.
 - https://github.com/research-line/rh-even-dominance - Conditional Riemann Hypothesis research atlas with scripts, certificates, Zenodo records, and proof-audit status boundaries.
+- https://github.com/research-line/VFDistiller - Local-first VCF/gVCF genetic variant annotation & filtering desktop app (gnomAD, ClinVar-oriented fields, FASTA validation; Research Use Only, not a medical device; transferred from biotec-line).
 
 Private or internal repositories are intentionally omitted from the public directory.
 
-Recent public activity snapshot (verified 2026-10-18; dates are the UTC day of
+Recent public activity snapshot (core verified 2026-10-18; transferred biotec-line tools checked 2026-12-07; dates are the UTC day of
 the API's pushed_at field, not a local-time conversion):
+- 2026-11-23: https://github.com/research-line/genotype-to-vcf - Local-first DTC DNA raw-data to VCF 4.2 converter (transferred from biotec-line; Research Use Only).
+- 2026-11-22: https://github.com/research-line/VFDistiller - Local-first VCF/gVCF variant annotation desktop app (transferred from biotec-line; Research Use Only).
 - 2026-10-18: https://github.com/research-line/.github - Organization profile, community health files, and machine-readable llms.txt.
 - 2026-10-15: https://github.com/research-line/fst-nash - Potential-game diagnostics for chaperone systems and protein-folding regimes.
 - 2026-10-08: https://github.com/research-line/functional-stability-theory - Main FST hub for domain proofs, applications, and reproducibility material.
