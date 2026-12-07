@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/research-line"><img src="https://img.shields.io/badge/GitHub_Org-research--line-0A2540?style=for-the-badge&logo=github" alt="GitHub Org Profile"></a>
-  <a href="https://github.com/research-line"><img src="https://img.shields.io/badge/Public_Repos-8-blue?style=for-the-badge" alt="Öffentliche Repos"></a>
+  <a href="https://github.com/research-line"><img src="https://img.shields.io/badge/Public_Repos-10_indexiert-blue?style=for-the-badge" alt="Öffentliche Repos"></a>
   <a href="https://github.com/open-bricks"><img src="https://img.shields.io/badge/Ecosystem-open--bricks-blue?style=for-the-badge" alt="Ecosystem open-bricks"></a>
   <a href="https://github.com/research-line"><img src="https://img.shields.io/badge/Domain-Open_Science_%26_Math_Physics-purple?style=for-the-badge" alt="Domain Open Science"></a>
   <a href="https://zenodo.org"><img src="https://img.shields.io/badge/Zenodo-DOIs_Archival-0298c3?style=for-the-badge&logo=zenodo" alt="Zenodo Archival DOIs"></a>
@@ -21,11 +21,11 @@
 
 **Open-Access-Forschungsrepositories mit Preprints, mathematischen Beweisnotizen, Jupyter Notebooks, reproduzierbaren Forschungsdaten und Zenodo-DOI-Archivierung.**
 
-`research-line` bündelt öffentliche wissenschaftliche Arbeiten aus der mathematischen Physik (Functional Stability Theory), der Kosmologie modifizierter Gravitation (Curvature Relaxation Model), der routenbezogenen Riemann-Hypothesen-Analyse, der Zahlentheorie & Hecke-Quotienten-Verifikation (HCT/abc-Vermutung), der KI-Gesellschaftsforschung (Synthetic Worldview Reconstruction) und der theoretischen Computerbiologie (FST-Nash Chaperon-Dynamiken). Alle Repositories dienen der Inspektion, der Open-Science-Prüfung, dem Peer Review, der Zitation und der weiterführenden Forschung.
+`research-line` bündelt öffentliche wissenschaftliche Arbeiten aus der mathematischen Physik (Functional Stability Theory), der Kosmologie modifizierter Gravitation (Curvature Relaxation Model), der routenbezogenen Riemann-Hypothesen-Analyse, der Zahlentheorie & Hecke-Quotienten-Verifikation (HCT/abc-Vermutung), der KI-Gesellschaftsforschung (Synthetic Worldview Reconstruction), der theoretischen Computerbiologie (FST-Nash Chaperon-Dynamiken) sowie lokale Bioinformatik-Forschungswerkzeuge (`genotype-to-vcf`, `VFDistiller`, übertragen aus `biotec-line`). Alle Repositories dienen der Inspektion, der Open-Science-Prüfung, dem Peer Review, der Zitation und der weiterführenden Forschung.
 
 > [!NOTE]
 > Maschinenlesbarer Ökosystem-Kontext für KI-Agenten, Crawler und automatisierte Tools ist unter **[llms.txt](https://github.com/research-line/.github/blob/main/llms.txt)** verfügbar.
-> Öffentlicher Index geprüft gegen live GitHub-API: **18. Oktober 2026** (2026-10-18).
+> Kernindex geprüft gegen live GitHub-API: **18. Oktober 2026** (2026-10-18); aus `biotec-line` übertragene Bioinformatik-Forschungswerkzeuge ergänzt am **2026-12-07**.
 
 > [!IMPORTANT]
 > **Open Science & Statusgrenzen:** Die Repositories dieser Organisation enthalten Forschungscode, Beweisaudits, Preprints und Berechnungsnotebooks. Archivarische Snapshot-DOIs sind auf Zenodo hinterlegt. Bitte beachten Sie die repo-spezifischen `README.md`- und `CITATION.cff`-Dateien bezüglich des konkreten Status (etabliert, konditional, explorativ oder archiviert). Keine der Inhalten stellt medizinische, rechtliche oder finanzielle Beratung dar.
@@ -43,6 +43,7 @@ flowchart TD
         HCT["abc-Vermutung & Hecke-Annihilatoren<br/><b>abc-hct</b>"]
         SWR["KI-Elite Weltbild-Rekonstruktion<br/><b>ai-elite-swr</b>"]
         FST_NASH["Chaperon- & Faltungstheorie<br/><b>fst-nash</b>"]
+        BIO["Bioinformatik & Varianten-Workflows<br/><b>genotype-to-vcf</b> · <b>VFDistiller</b>"]
         RFEP["RFEP Brückenframework<br/><b>rfep-framework</b> <i>(Archiviert)</i>"]
     end
 
@@ -64,6 +65,7 @@ flowchart TD
     HCT --> Notebooks & Zenodo
     SWR --> Data & Zenodo
     FST_NASH --> Notebooks
+    BIO --> Notebooks & Data
     RFEP --> Zenodo
 
     Outputs --> Sister_Ecosystems
@@ -81,13 +83,15 @@ flowchart TD
 | **Kosmologie & Modifizierte Gravitation** | **[crm-cosmology](https://github.com/research-line/crm-cosmology)** | Curvature Relaxation Model (CRM) Arbeiten & Skripte für Checks bezüglich CMB, Pantheon+, MOND & SPARC |
 | **KI-Führungsriegen Weltbild-Analyse** | **[ai-elite-swr](https://github.com/research-line/ai-elite-swr)** | Synthetic Worldview Reconstruction öffentlicher KI-Aussagen mit Preprints, Prompts, Validierungs-Daten & Abbildungen |
 | **Proteinfaltung & Spieltheorie** | **[fst-nash](https://github.com/research-line/fst-nash)** | Potentialspiel-Diagnostik für Chaperon-Systeme und Proteinfaltungs-Regime |
+| **DTC-DNA zu VCF-Konvertierung *(Nur für Forschungszwecke)*** | **[genotype-to-vcf](https://github.com/research-line/genotype-to-vcf)** | Local-First DTC-DNA-Rohdaten zu VCF 4.2 Konverter (GRCh37/GRCh38, dbSNP/FASTA, PySide6 GUI & Headless CLI) |
+| **VCF/gVCF Varianten-Annotation *(Nur für Forschungszwecke)*** | **[VFDistiller](https://github.com/research-line/VFDistiller)** | Local-First VCF/gVCF Varianten-Annotation & Filterung (gnomAD, ClinVar-orientierte Felder, FASTA-Validierung, Forschungsexporte) |
 | **Historisches RFEP-Material** | **[rfep-framework](https://github.com/research-line/rfep-framework)** | Archivierte Grundlagen des Renormalized Free-Energy Principles mit Zenodo-Verlinkung |
 
 ---
 
 ## Öffentliches Repository-Verzeichnis
 
-Dieser Index umfasst alle 8 öffentlichen Repositories von `research-line` (Stand: **18. Oktober 2026**). Private oder interne Entwicklungs-Repositories sind im öffentlichen Verzeichnis bewusst ausgeschlossen.
+Dieser Index umfasst die 8 öffentlichen Kern-Repositories von `research-line` (Stand: **18. Oktober 2026**) sowie die beiden am **2026-12-07** aus [`biotec-line`](https://github.com/biotec-line) übertragenen Bioinformatik-Forschungswerkzeuge (`genotype-to-vcf`, `VFDistiller`). Private oder interne Entwicklungs-Repositories sind im öffentlichen Verzeichnis bewusst ausgeschlossen.
 
 | Repository | Status | Fachbereich | Rolle & Beschreibung |
 |---|---|---|---|
@@ -97,8 +101,13 @@ Dieser Index umfasst alle 8 öffentlichen Repositories von `research-line` (Stan
 | **[crm-cosmology](https://github.com/research-line/crm-cosmology)** | Aktiv | Kosmologie | Curvature Relaxation Model Arbeiten und Code für modifizierte Gravitationsprüfungen |
 | **[fst-nash](https://github.com/research-line/fst-nash)** | Aktiv | Computerbiologie-Theorie | Potentialspiel-Diagnostik für Chaperon-Systeme und Proteinfaltungs-Regime |
 | **[functional-stability-theory](https://github.com/research-line/functional-stability-theory)** | Aktiv | Mathematische Physik | Functional Stability Theory Programmmaterial, Domain-Beweise und Reproduzierbarkeitsflächen |
+| **[genotype-to-vcf](https://github.com/research-line/genotype-to-vcf)** | Aktiv | Bioinformatik *(Nur für Forschungszwecke)* | Local-First DTC-DNA-Rohdaten zu VCF 4.2 Konverter mit PySide6 GUI, Headless CLI, GRCh37/GRCh38 Erkennung und dbSNP/FASTA-Abgleich *(übertragen aus `biotec-line`)* |
 | **[rfep-framework](https://github.com/research-line/rfep-framework)** | Archiviert | Mathematische Physik | Früheres RFEP-Brückenmaterial; aufbewahrt für Zitationen, Vergleiche und Historie |
 | **[rh-even-dominance](https://github.com/research-line/rh-even-dominance)** | Aktiv | Zahlentheorie | Konditionaler Riemann-Hypothesen-Atlas mit Skripten, Zertifikaten, Zenodo-Einträgen & Beweisgrenzen |
+| **[VFDistiller](https://github.com/research-line/VFDistiller)** | Aktiv | Bioinformatik *(Nur für Forschungszwecke)* | Local-First VCF/gVCF Varianten-Annotation & Filterung mit gnomAD/ClinVar-orientierten Feldern, FASTA-Validierung und Forschungsexporten *(übertragen aus `biotec-line`)* |
+
+> [!IMPORTANT]
+> **Forschungsvorbehalt (Research Use Only — `genotype-to-vcf`, `VFDistiller`):** Beide aus [biotec-line](https://github.com/biotec-line) übertragenen Werkzeuge dienen ausschließlich der bioinformatischen Forschung, Lehre, Softwareentwicklung und reproduzierbaren lokalen Workflows. Sie sind **keine Medizinprodukte**, **keine In-vitro-Diagnostika (IVD)**, **nicht klinisch validiert** und **nicht für die Diagnose, Prognose, Therapieentscheidung oder klinische Interpretation genetischer Befunde bestimmt**. Die Verantwortung für den rechtmäßigen Umgang mit genetischen Daten und die lokale Speichersicherheit liegt bei den Nutzerinnen und Nutzern.
 
 ---
 
@@ -128,7 +137,7 @@ Einige angewandte Gesundheitspolitik-, Verordnungsrisiko- und Diagnostikprojekte
 | **[doc-bricks](https://github.com/doc-bricks)** | Dokumenten-Tools | Markdown-Tools, PDF-Verarbeitung, OCR-Engines und Dokumenten-Workflows |
 | **[dev-bricks](https://github.com/dev-bricks)** | Entwickler-Tools | Entwicklerwerkzeuge und IDEs (DevCenter, CodeBox, pythonbox, MethodenAnalyser, CareCenter) |
 | **[research-line](https://github.com/research-line)** | Open Science | Open-Access-Forschung in mathematischer Physik, Kosmologie, Zahlentheorie & KI-Gesellschaft |
-| **[biotec-line](https://github.com/biotec-line)** | Bioinformatik | Genomische Varianten-Tools, VCF-Verarbeitung und klinische Genetik |
+| **[biotec-line](https://github.com/biotec-line)** | Bioinformatik *(Wegweiser)* | Frühere Bioinformatik-Organisation; `genotype-to-vcf` und `VFDistiller` sind nach `research-line` umgezogen |
 | **[entertain-and-more](https://github.com/entertain-and-more)** | Entertainment | Spiele mit KI-Integration, interaktives Schach (ChatAndChess) und Audio-Tools (KlangpultLight) |
 | **[assistassets-ai](https://github.com/assistassets-ai)** | Finanz-KI | Local-First Finanzanalysen, Indikatoren und Assistenz-Tools (FinancialProof) |
 | **[um-bruch](https://github.com/um-bruch)** | Angewandte Gesundheit | Studien zur Versorgungssicherheit, Verordnungsampel und Systemmedizin |
@@ -143,6 +152,8 @@ Die Datumsangaben sind der UTC-Tag von `pushed_at`, nicht in Ortszeit umgerechne
 
 | Repository | Letzter Push | Ausrichtung & Navigation |
 |---|---:|---|
+| **[genotype-to-vcf](https://github.com/research-line/genotype-to-vcf)** | **2026-11-23** | Local-First DTC-DNA-Rohdaten zu VCF 4.2 Konverter *(übertragen aus `biotec-line`; nur für Forschungszwecke)* |
+| **[VFDistiller](https://github.com/research-line/VFDistiller)** | **2026-11-22** | Local-First VCF/gVCF Varianten-Annotation Desktop-App *(übertragen aus `biotec-line`; nur für Forschungszwecke)* |
 | **[.github](https://github.com/research-line/.github)** | **2026-10-18** | Organisationsprofil, Community-Dateien & maschinenlesbares `llms.txt` |
 | **[fst-nash](https://github.com/research-line/fst-nash)** | **2026-10-15** | Potentialspiel-Diagnostik für Chaperon-Systeme und Proteinfaltungs-Regime |
 | **[functional-stability-theory](https://github.com/research-line/functional-stability-theory)** | **2026-10-08** | Haupt-FST-Hub für Domain-Beweise, Anwendungen & Reproduzierbarkeitsflächen |
@@ -158,7 +169,7 @@ Die Datumsangaben sind der UTC-Tag von `pushed_at`, nicht in Ortszeit umgerechne
 
 - **Aktueller Status:** Nutzen Sie die `README.md`- und `CITATION.cff`-Dateien des jeweiligen Repositories für offizielle Zitationsmetadaten und aktuelle Statusbeschreibungen.
 - **Archivarische Datensätze:** Betrachten Sie Zenodo-DOI-Einträge als persistente Publikations-Snapshots, während GitHub den lebenden Code, laufende Audits und Beweisaktualisierungen bereitstellt.
-- **Suchbegriffe:** Nutzen Sie exakte Repository-Namen wie `research-line/abc-hct`, `research-line/functional-stability-theory`, `research-line/crm-cosmology`, `research-line/rh-even-dominance`, `research-line/fst-nash` oder `research-line/ai-elite-swr`.
+- **Suchbegriffe:** Nutzen Sie exakte Repository-Namen wie `research-line/abc-hct`, `research-line/functional-stability-theory`, `research-line/crm-cosmology`, `research-line/rh-even-dominance`, `research-line/fst-nash`, `research-line/ai-elite-swr`, `research-line/genotype-to-vcf` oder `research-line/VFDistiller`.
 - **Wichtige Discovery-Phrasen:** `research-line open-access research software`, `research-line Zenodo DOI reproducible research`, `research-line abc-hct`, `research-line abc conjecture Hecke quotient certificates`, `research-line Manin symbol pairing engine`, `research-line Functional Stability Theory`, `research-line FST domain proofs`, `research-line Curvature Relaxation Model CMB Pantheon MOND SPARC`, `research-line conditional Riemann Hypothesis proof audit`, `research-line AI elite worldview reconstruction`, `research-line chaperone systems FST-Nash`.
 - **Maschinenlesbarer Kontext:** Nutzen Sie [`research-line/.github/llms.txt`](https://github.com/research-line/.github/blob/main/llms.txt) für KI-Crawler und automatisierte Agenten.
 

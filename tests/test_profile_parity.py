@@ -14,8 +14,10 @@ PUBLIC_REPOS = [
     "crm-cosmology",
     "fst-nash",
     "functional-stability-theory",
+    "genotype-to-vcf",
     "rfep-framework",
     "rh-even-dominance",
+    "VFDistiller",
 ]
 
 SISTER_ORGS = [
