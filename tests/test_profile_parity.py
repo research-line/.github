@@ -3,15 +3,16 @@
 
 import os
 import re
-import pytest
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
 PUBLIC_REPOS = [
     ".github",
     "abc-hct",
+    "ai-assisted-research",
     "ai-elite-swr",
     "crm-cosmology",
+    "eth-dependency-atlas",
     "fst-nash",
     "functional-stability-theory",
     "genotype-to-vcf",
@@ -21,6 +22,8 @@ PUBLIC_REPOS = [
 ]
 
 SISTER_ORGS = [
+    "open201miles",
+    "13upto200",
     "open-bricks",
     "ellmos-ai",
     "file-bricks",
@@ -64,7 +67,7 @@ def test_markdown_fence_balance():
 
 
 def test_public_repo_inventory():
-    """Verify all 8 public repos are cataloged in core profile documents."""
+    """Verify all 12 public repos are cataloged in core profile documents."""
     target_files = [
         "profile/README.md",
         "profile/README_de.md",
@@ -97,9 +100,9 @@ def test_private_repo_leak_guard():
 
 
 def test_check_timestamp_parity():
-    """Verify verification date 2026-10-18 across profile files."""
-    expected_iso = "2026-10-18"
-    expected_de = "18. Oktober 2026"
+    """Verify verification date 2026-12-20 across profile files."""
+    expected_iso = "2026-12-20"
+    expected_de = "20. Dezember 2026"
 
     en_content = get_file_content("profile/README.md")
     assert expected_iso in en_content
@@ -119,9 +122,36 @@ def test_activity_snapshot_integrity():
     en_content = get_file_content("profile/README.md")
     de_content = get_file_content("profile/README_de.md")
 
-    for push_repo in ["rh-even-dominance", "functional-stability-theory", "abc-hct", "crm-cosmology", "fst-nash", ".github"]:
+    for push_repo in [
+        "functional-stability-theory",
+        "ai-assisted-research",
+        "rh-even-dominance",
+        "abc-hct",
+        "crm-cosmology",
+        ".github",
+        "ai-elite-swr",
+        "genotype-to-vcf",
+        "VFDistiller",
+        "eth-dependency-atlas",
+        "fst-nash",
+    ]:
         assert push_repo in en_content
         assert push_repo in de_content
+
+
+def test_status_boundaries_present():
+    """Verify Condition A0 and Research Use Only disclaimers are preserved."""
+    en_content = get_file_content("profile/README.md")
+    de_content = get_file_content("profile/README_de.md")
+    llms_content = get_file_content("llms.txt")
+
+    assert "Condition A0" in en_content
+    assert "Bedingung A0" in de_content
+    assert "Condition A0" in llms_content
+    assert "Research Use Only" in en_content
+    assert "not medical devices" in en_content.lower()
+    assert "keine medizinprodukte" in de_content.lower()
+    assert "Research Use Only" in llms_content
 
 
 def test_ecosystem_cross_linking():
@@ -151,7 +181,7 @@ def test_utf8_encoding_and_umlauts():
     assert "\ufffd" not in de_content, "Unicode replacement character (mojibake) in profile/README_de.md"
     assert "Öffentliche Repos" in de_content
     assert "Zahlentheorie" in de_content
-    assert "übergreifenden" in de_content or "Dachstruktur" in de_content
+    assert "Ökosystem" in de_content
 
 
 def test_security_policy_integrity():
