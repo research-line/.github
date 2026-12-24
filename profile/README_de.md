@@ -145,7 +145,7 @@ Im Dezember 2026 wurde das Open-Source-Ökosystem in der **201miles**-Organisati
 | **[13upto200](https://github.com/13upto200)** | Eigenständige Tools | Eigenständige Local-First-Werkzeuge für Dokumente, Dateien, Prompts und Entwicklung (konsolidiert aus den `*-bricks`- und `ellmos`-Linien) |
 | **[research-line](https://github.com/research-line)** | Open Science | Open-Access-Forschung in mathematischer Physik, Kosmologie, Zahlentheorie, Komplexitätstheorie, KI-Forschungsmethodik, KI-Gesellschaft & Bioinformatik |
 | **[um-bruch](https://github.com/um-bruch)** | Angewandte Gesundheit | Studien zur Versorgungssicherheit, Verordnungsampel und Systemmedizin |
-| **[entertain-and-more](https://github.com/entertain-and-more)** | Entertainment | Spiele mit KI-Integration, interaktives Schach (ChatAndChess) und Audio-Tools (KlangpultLight) |
+| **[entertain-and-more](https://github.com/entertain-and-more)** | Entertainment | Spiele mit KI-Integration, Terminal-Schach (ChatAndChess) und Pen-and-Paper-Werkzeuge (rpx) |
 | **[open-bricks](https://github.com/open-bricks)** | Dachstruktur *(abgelöst)* | Abgelöste Dachorganisation; Desktop-Apps liegen unter `13upto200`, der KI-/Assistenz-Stack unter `open201miles` |
 | **[ellmos-ai](https://github.com/ellmos-ai)** | LLM-OS *(im Übergang)* | Frühere LLM-OS-/Agenten-Organisation; aktive öffentliche Repositories wurden nach `open201miles` konsolidiert |
 | **[file-bricks](https://github.com/file-bricks)** | Desktop-Tools *(Wegweiser)* | Frühere PySide6-Dateiverwaltungs-Organisation; aktive Tools sind nach `13upto200` umgezogen |

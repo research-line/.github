@@ -145,7 +145,7 @@ In December 2026, the open-source ecosystem consolidated into the **201miles** o
 | **[13upto200](https://github.com/13upto200)** | Standalone Tools | Standalone local-first document, file, prompt, and developer utilities consolidated from the `*-bricks` and `ellmos` lines |
 | **[research-line](https://github.com/research-line)** | Open Science | Open-access research in mathematical physics, cosmology, number theory, complexity theory, AI methodology, AI society, and bioinformatics research tools |
 | **[um-bruch](https://github.com/um-bruch)** | Applied Health | Public health policy studies, prescribing risk analysis, and systems medicine |
-| **[entertain-and-more](https://github.com/entertain-and-more)** | Entertainment | Games with AI integration, interactive chess (ChatAndChess), and audio tools (KlangpultLight) |
+| **[entertain-and-more](https://github.com/entertain-and-more)** | Entertainment | Games with AI integration, terminal chess (ChatAndChess), and tabletop RPG tools (rpx) |
 | **[open-bricks](https://github.com/open-bricks)** | Legacy Umbrella *(Retired)* | Retired umbrella organization; desktop apps moved to `13upto200`, AI/assistant stack moved to `open201miles` |
 | **[ellmos-ai](https://github.com/ellmos-ai)** | Legacy LLM-OS *(Transitioning)* | Historical LLM-OS / agent stack organization; active public repositories consolidated into `open201miles` |
 | **[file-bricks](https://github.com/file-bricks)** | Legacy Desktop *(Redirect)* | Legacy PySide6 file-management organization; active tools moved to `13upto200` |
