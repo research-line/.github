@@ -1,4 +1,4 @@
-## Last-checked: 2026-10-18
+## Last-checked: 2026-12-20
 
 # research-line
 
@@ -7,20 +7,22 @@ Organization profile repository: https://github.com/research-line/.github
 Primary profile README (EN): https://github.com/research-line/.github/blob/main/profile/README.md
 Primary profile README (DE): https://github.com/research-line/.github/blob/main/profile/README_de.md
 
-research-line hosts public open-research repositories with papers, scripts, proof notes, reproducibility material, and project documentation.
-The work spans mathematical physics, cosmology, Riemann Hypothesis route analysis, number theory & Hecke quotient verification (HCT/abc conjecture), AI-society studies, computational biology theory, and local-first bioinformatics research tools (genotype-to-vcf, VFDistiller — transferred from biotec-line on 2026-12-07, strictly Research Use Only, not medical devices or clinical diagnostics).
+research-line hosts public open-research repositories with papers, scripts, proof notes, living datasets, transparency templates, reproducibility material, and project documentation.
+The work spans mathematical physics, cosmology, Riemann Hypothesis route analysis, number theory & Hecke quotient verification (HCT/abc conjecture), fine-grained complexity dependency mapping (eth-dependency-atlas — pilot v0.3 under Condition A0), AI-assisted research methodology and blank forms (ai-assisted-research — Stage 1 public companion), AI-society studies, computational biology theory, and local-first bioinformatics research tools (genotype-to-vcf, VFDistiller — transferred from biotec-line on 2026-12-07, strictly Research Use Only, not medical devices or clinical diagnostics).
 All major repositories are Zenodo-linked with persistent DOIs for archival citation.
 
 ## Audience
 
-Researchers, mathematicians, computational scientists, and developers looking for open-access reproducibility material in mathematical physics, cosmology, number theory, AI-society studies, and computational biology theory.
+Researchers, mathematicians, computational scientists, and developers looking for open-access reproducibility material in mathematical physics, cosmology, number theory, complexity theory, research methodology, AI-society studies, and computational biology theory.
 
-Public research-line repositories (indexed: 10 — 8 core verified 2026-10-18 + 2 bioinformatics research tools transferred from biotec-line on 2026-12-07):
-- Indexed repository count: 10
+Public research-line repositories (indexed: 12 — 11 active, 1 archived; verified against live GitHub API 2026-12-20):
+- Indexed repository count: 12
 - https://github.com/research-line/.github - Organization profile, default community-health files, and machine-readable ecosystem context.
 - https://github.com/research-line/abc-hct - High-Characteristic-Torsion abc research papers, proof notes, Manin symbol pairings over Hecke algebras, and reproducible no-Magma Hecke quotient rank certificates.
+- https://github.com/research-line/ai-assisted-research - Stage 1 public companion to the four-part Zenodo series on AI-assisted research, review, and scientific transparency (reading guide, blank forms, SHA-256 checksums; DOI 10.5281/zenodo.25308262).
 - https://github.com/research-line/ai-elite-swr - LLM-assisted worldview reconstruction with papers, prompts, validation outputs, figures, and reproducible research data.
 - https://github.com/research-line/crm-cosmology - Curvature Relaxation Model papers and code for CMB, Pantheon+, MOND, and SPARC-oriented checks.
+- https://github.com/research-line/eth-dependency-atlas - Living open dataset (v0.3 pilot, DOI 10.5281/zenodo.24024060) mapping results conditional on ETH/SETH/Gap-ETH/#ETH, 3SUM, and APSP under Condition A0 (reported October 2026 refutations unconfirmed as of 2026-11-06).
 - https://github.com/research-line/fst-nash - Potential-game diagnostics for chaperone systems and protein-folding regimes.
 - https://github.com/research-line/functional-stability-theory - Functional Stability Theory programme material, domain proofs, applications, and reproducibility surfaces.
 - https://github.com/research-line/genotype-to-vcf - Local-first DTC DNA raw-data to VCF 4.2 converter (GRCh37/GRCh38, dbSNP/FASTA, PySide6 GUI & headless CLI; Research Use Only, not a medical device; transferred from biotec-line).
@@ -30,17 +32,19 @@ Public research-line repositories (indexed: 10 — 8 core verified 2026-10-18 + 
 
 Private or internal repositories are intentionally omitted from the public directory.
 
-Recent public activity snapshot (core verified 2026-10-18; transferred biotec-line tools checked 2026-12-07; dates are the UTC day of
+Recent public activity snapshot (verified 2026-12-20; dates are the UTC day of
 the API's pushed_at field, not a local-time conversion):
+- 2026-12-19: https://github.com/research-line/functional-stability-theory - Main FST hub for domain proofs, applications, and reproducibility material.
+- 2026-12-16: https://github.com/research-line/ai-assisted-research - Stage 1 companion, reading guide, blank forms, and SHA-256 checksums for the Zenodo series on AI-assisted research.
+- 2026-12-15: https://github.com/research-line/rh-even-dominance - Conditional Riemann Hypothesis research atlas with scripts, certificates, Zenodo records, and proof-audit boundaries.
+- 2026-12-15: https://github.com/research-line/abc-hct - HCT abc research papers, proof notes, and reproducible no-Magma Hecke quotient rank certificates.
+- 2026-12-14: https://github.com/research-line/crm-cosmology - Curvature Relaxation Model papers and code for modified-gravity checks across CMB, Pantheon+, MOND, and SPARC.
+- 2026-12-07: https://github.com/research-line/.github - Organization profile, community health files, and machine-readable llms.txt.
+- 2026-12-06: https://github.com/research-line/ai-elite-swr - Synthetic Worldview Reconstruction of AI Elite worldviews: papers, prompts, validation outputs, figures, and data.
 - 2026-11-23: https://github.com/research-line/genotype-to-vcf - Local-first DTC DNA raw-data to VCF 4.2 converter (transferred from biotec-line; Research Use Only).
 - 2026-11-22: https://github.com/research-line/VFDistiller - Local-first VCF/gVCF variant annotation desktop app (transferred from biotec-line; Research Use Only).
-- 2026-10-18: https://github.com/research-line/.github - Organization profile, community health files, and machine-readable llms.txt.
-- 2026-10-15: https://github.com/research-line/fst-nash - Potential-game diagnostics for chaperone systems and protein-folding regimes.
-- 2026-10-08: https://github.com/research-line/functional-stability-theory - Main FST hub for domain proofs, applications, and reproducibility material.
-- 2026-10-04: https://github.com/research-line/abc-hct - HCT abc research papers, proof notes, and reproducible no-Magma Hecke quotient rank certificates.
-- 2026-10-03: https://github.com/research-line/crm-cosmology - Curvature Relaxation Model papers and code for modified-gravity checks across CMB, Pantheon+, MOND, and SPARC.
-- 2026-09-19: https://github.com/research-line/rh-even-dominance - Conditional Riemann Hypothesis research atlas with scripts, certificates, Zenodo records, and proof-audit boundaries.
-- 2026-08-05: https://github.com/research-line/ai-elite-swr - Synthetic Worldview Reconstruction of AI Elite worldviews: papers, prompts, validation outputs, figures, and data.
+- 2026-11-06: https://github.com/research-line/eth-dependency-atlas - Living pilot dataset (v0.3, Condition A0) of results conditional on ETH/SETH/Gap-ETH/#ETH, 3SUM, and APSP.
+- 2026-11-01: https://github.com/research-line/fst-nash - Potential-game diagnostics for chaperone systems and protein-folding regimes.
 - 2026-03-19: https://github.com/research-line/rfep-framework - Earlier RFEP bridge material; retained for citation, baseline comparison, and historical context.
 
 Related Um:bruch repositories:
@@ -50,23 +54,25 @@ Related Um:bruch repositories:
 - https://github.com/um-bruch/system-medicine
 - https://github.com/um-bruch/locuterra
 
-Sister organizations in the open-bricks umbrella:
+Sister organizations (primary 201miles family + legacy redirect pointers):
+- https://github.com/open201miles
+- https://github.com/13upto200
+- https://github.com/um-bruch
+- https://github.com/entertain-and-more
 - https://github.com/open-bricks
 - https://github.com/ellmos-ai
 - https://github.com/file-bricks
 - https://github.com/doc-bricks
 - https://github.com/dev-bricks
 - https://github.com/biotec-line
-- https://github.com/entertain-and-more
 - https://github.com/assistassets-ai
-- https://github.com/um-bruch
 - https://github.com/lukisch
 
 Interpretation guidance:
 - Use each repository README and CITATION.cff, where present, as the current status and citation surface.
 - Treat Zenodo records as archival DOI publication records and GitHub as the live code/documentation surface.
-- Do not infer unconditional proof, medical validation, or production suitability unless a repository explicitly states that status.
-- Prefer exact repository names in search and citation contexts, for example "research-line/abc-hct", "research-line/functional-stability-theory", "research-line/rh-even-dominance", or "research-line/crm-cosmology".
+- Do not infer unconditional proof, independent confirmation of Condition A0 refutations, medical validation, or production suitability unless a repository explicitly states that status.
+- Prefer exact repository names in search and citation contexts, for example "research-line/functional-stability-theory", "research-line/ai-assisted-research", "research-line/rh-even-dominance", "research-line/abc-hct", "research-line/crm-cosmology", or "research-line/eth-dependency-atlas".
 
 ## Search Phrases
 
@@ -82,6 +88,8 @@ research-line mathematical physics domain proofs
 research-line curvature relaxation model
 research-line Curvature Relaxation Model CMB Pantheon MOND SPARC
 research-line Riemann Hypothesis atlas
+research-line ETH dependency atlas fine-grained complexity
+research-line AI-assisted research transparency forms
 research-line potential-game protein-folding diagnostics
 research-line chaperone systems FST-Nash
 research-line AI elite worldview reconstruction
@@ -89,7 +97,6 @@ research-line AI governance belief systems
 research-line Zenodo open science
 research-line Zenodo DOI reproducible research
 research-line proof notes Zenodo DOI records
-research-line open-access research software
 research-line conditional Riemann Hypothesis proof audit
 research-line fst-nash
 ```

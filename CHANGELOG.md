@@ -2,10 +2,24 @@
 
 All notable changes to the `research-line/.github` repository will be documented in this file.
 
+## [2026-12-20]
+
+### Added & Updated
+- **Org Profile Health & Startseiten-Audit (Routine: `GITHUBBOT_ORGA_README_MD_STARTSEITE_HEALTH`):** Full live-API reconciliation of all public `research-line` repositories via dedicated branch + PR for `githubbot-multi-bot`.
+- **Closed 2 public index gaps (`10 -> 12` public repositories; 11 active, 1 archived):**
+  - Added **[`ai-assisted-research`](https://github.com/research-line/ai-assisted-research)** (pushed `2026-12-16`): Stage 1 public companion to the four-part Zenodo series (`10.5281/zenodo.25308262`) with reading guide, blank forms, and SHA-256 checksums.
+  - Added **[`eth-dependency-atlas`](https://github.com/research-line/eth-dependency-atlas)** (pushed `2026-11-06`): Living pilot dataset (`v0.3`, `10.5281/zenodo.24024060`) mapping results conditional on ETH/SETH/Gap-ETH/#ETH (and 3SUM/APSP), explicitly preserving the Condition A0 / unconfirmed-refutations status boundary.
+- **Refreshed live UTC `pushed_at` activity snapshot (`2026-12-20`)** across `profile/README.md`, `profile/README_de.md`, `README.md`, and `llms.txt`:
+  - `functional-stability-theory` (`2026-12-19`), `ai-assisted-research` (`2026-12-16`), `rh-even-dominance` (`2026-12-15`), `abc-hct` (`2026-12-15`), `crm-cosmology` (`2026-12-14`), `.github` (`2026-12-07`), `ai-elite-swr` (`2026-12-06`), `genotype-to-vcf` (`2026-11-23`), `VFDistiller` (`2026-11-22`), `eth-dependency-atlas` (`2026-11-06`), `fst-nash` (`2026-11-01`), `rfep-framework` (`2026-03-19`, archived).
+- **Updated sister-organization navigation:** Added `open201miles` and `13upto200` following the December 2026 ecosystem consolidation while retaining legacy organization links (`open-bricks`, `ellmos-ai`, `file-bricks`, `doc-bricks`, `dev-bricks`, `biotec-line`, `assistassets-ai`) as clear migration pointers.
+- **Badges, diagrams, discoverability & attribution:** Updated repo-count (`12_indexed` / `12_indexiert`), ecosystem (`open201miles`), and verification (`2026--12--20`) badges; extended the EN/DE Mermaid `flowchart TD` architecture diagrams with `ai-assisted-research`, `eth-dependency-atlas`, `open201miles`, and `13upto200`; expanded search terms / discovery phrases; preserved `logo.jpg`, Research Use Only notices (`genotype-to-vcf`, `VFDistiller`), and all 5 verified `um-bruch` cross-links; added concise Geiger attribution lines.
+- **Contract tests (`tests/test_profile_parity.py`):** Expanded `PUBLIC_REPOS` (`10 -> 12`), added `open201miles`/`13upto200` to `SISTER_ORGS`, updated verification date assertions to `2026-12-20` / `20. Dezember 2026`, and added explicit checks for Condition A0 and Research Use Only boundary wording.
+- **Zero-leak invariant:** Verified 12 public repositories only; all 5 private repositories remain excluded.
+
 ## [2026-10-18]
 
 ### Added & Updated
-- **Org Profile Health & Startseiten-Audit (Routine: GITHUBBOT_ORGA_README_MD_STARTSEITE_HEALTH):** Turnusgemäßes Re-Audit des Organisationsprofils gegen die Live-GitHub-API (Akteur: claude-desktop, Host ASUS-GEI).
+- **Org Profile Health & Startseiten-Audit (Routine: GITHUBBOT_ORGA_README_MD_STARTSEITE_HEALTH):** Turnusgemäßes Re-Audit des Organisationsprofils gegen die Live-GitHub-API (Akteur: claude-desktop).
 - **Register-Vollabgleich (lückenlos):** `gh api orgs/research-line/repos --paginate` liefert 8 öffentliche Repositories (7 aktiv + 1 archiviert). Der Index aller vier Startseitenflächen führt genau diese 8 — **keine Lücke, kein Drift**. Die 5 verlinkten `um-bruch`-Projekte (`regressangst`, `verordnungsampel`, `multiaxial-diagnostic-system`, `system-medicine`, `locuterra`) sind live ebenfalls vollständig vorhanden.
 - **Aktueller Aktivitäts-Snapshot (Stand 2026-10-18):** Aktualisierung der `pushed_at`-Aktivitätsdaten über alle Profilflächen (`profile/README.md`, `profile/README_de.md`, `README.md`, `llms.txt`); die Reihenfolge der Snapshot-Tabellen wurde entsprechend neu sortiert:
   - `.github`: Profil-Audit und Startseiten-Refresh am `2026-10-18`
