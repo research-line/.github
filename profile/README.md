@@ -181,8 +181,6 @@ of the API's `pushed_at` field, not a local-time conversion:
 
 - **Current Status:** Prefer the repository `README.md` and `CITATION.cff` where present for official citation metadata and current status annotations.
 - **Archival Records:** Treat Zenodo DOI records as archival publication snapshots, while GitHub hosts live code, ongoing updates, datasets, and proof-audit updates.
-- **Search Terms:** Search by exact repository names such as `research-line/functional-stability-theory`, `research-line/ai-assisted-research`, `research-line/rh-even-dominance`, `research-line/abc-hct`, `research-line/crm-cosmology`, `research-line/eth-dependency-atlas`, `research-line/fst-nash`, `research-line/ai-elite-swr`, `research-line/genotype-to-vcf`, or `research-line/VFDistiller`.
-- **Key Discovery Phrases:** `research-line open-access research software`, `research-line Zenodo DOI reproducible research`, `research-line abc-hct`, `research-line abc conjecture Hecke quotient certificates`, `research-line Manin symbol pairing engine`, `research-line Functional Stability Theory`, `research-line FST domain proofs`, `research-line Curvature Relaxation Model CMB Pantheon MOND SPARC`, `research-line conditional Riemann Hypothesis proof audit`, `research-line ETH dependency atlas fine-grained complexity`, `research-line AI-assisted research transparency forms`, `research-line AI elite worldview reconstruction`, `research-line chaperone systems FST-Nash`.
 - **Machine Context:** Use [`research-line/.github/llms.txt`](https://github.com/research-line/.github/blob/main/llms.txt) for machine-readable ecosystem indexing.
 
 ---
