@@ -12,8 +12,6 @@
   <a href="https://github.com/research-line"><img src="https://img.shields.io/badge/Domain-Open_Science_%26_Math_Physics-purple?style=for-the-badge" alt="Domain Open Science"></a>
   <a href="https://zenodo.org"><img src="https://img.shields.io/badge/Zenodo-DOIs_Archival-0298c3?style=for-the-badge&logo=zenodo" alt="Zenodo Archival DOIs"></a>
   <a href="https://github.com/research-line/.github/blob/main/llms.txt"><img src="https://img.shields.io/badge/LLM--Context-llms.txt-412991?style=for-the-badge" alt="LLM Context llms.txt"></a>
-  <a href="https://github.com/research-line/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/Security_SLA-48h_Response-brightgreen?style=for-the-badge" alt="Security SLA 48h Response"></a>
-  <a href="https://github.com/research-line"><img src="https://img.shields.io/badge/Verified-2026--12--20-blue?style=for-the-badge" alt="Verified 2026-12-20"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/License-CC--BY_4.0_%2F_MIT-green?style=for-the-badge" alt="License CC-BY 4.0 / MIT"></a>
 </p>
 

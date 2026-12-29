@@ -187,6 +187,6 @@ def test_utf8_encoding_and_umlauts():
 def test_security_policy_integrity():
     """Verify security contacts and advisory links in SECURITY.md."""
     sec_content = get_file_content("SECURITY.md")
-    for contact in ["security@open-bricks.org", "security@ellmos.ai", "lukas@open-bricks.org", "support@lukasgeiger.com"]:
+    for contact in ("kontakt@lukas-geiger-ai.de",):
         assert contact in sec_content, f'Missing contact "{contact}" in SECURITY.md'
     assert "GitHub Security Advisories" in sec_content
